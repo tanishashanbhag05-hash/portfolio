@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Portfolio, Resume, and Bio-data of Tanishaa Shanbhag, 5th Semester Computer Science and Engineering undergraduate.">
+  <title>Home | Tanishaa Shanbhag — 5th Sem CSE Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" width="34" height="34" alt="">
+        <span>Tanishaa Shanbhag</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="site-menu"
+          >
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg>
+            <span>Menu</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a class="nav-cta" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sun"></use></svg>
+          <span data-theme-label>Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content" tabindex="-1">
+    <div class="container">
+      <section class="hero-bento" aria-labelledby="home-heading">
+        <div>
+          <p class="eyebrow">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sparkles"></use></svg>
+            5th Sem CSE &middot; Mangaluru, India
+          </p>
+          <h1 class="hero-title" id="home-heading">
+            Hi, I’m <span class="gradient-name">Tanishaa Shanbhag</span>.
+          </h1>
+
+          <div class="hero-role" data-role-ticker>
+            <span class="visually-hidden">5th Sem CSE Undergraduate, Full-Stack Web Developer, Frontend &amp; UI Systems Builder, Python &amp; JavaScript Programmer</span>
+            <span aria-hidden="true">
+              <span data-role-text>5th Sem CSE Undergraduate</span><span class="hero-role__cursor"></span>
+            </span>
+            <button
+              class="hero-role__toggle"
+              type="button"
+              data-role-toggle
+              aria-label="Pause role animation"
+              hidden
+            >
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pause"></use></svg>
+            </button>
+          </div>
+
+          <p class="hero-intro">
+            I am a fifth-semester Computer Science and Engineering undergraduate focused on building fast, accessible
+            web applications, clean UI architectures, and practical machine learning tools. Explore my printable resume,
+            official bio-data, and engineering projects below.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button--primary" href="resume.html">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#file-text"></use></svg>
+              View Resume
+            </a>
+            <a class="button button--secondary" href="biodata.html">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#id-card"></use></svg>
+              View Bio-data
+            </a>
+            <a class="button button--secondary" href="projects.html">
+              Projects
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile overview">
+          <figure class="hero-portrait">
+            <img src="assets/avatar.svg" alt="Vector portrait illustration of Tanishaa Shanbhag" width="400" height="420">
+          </figure>
+          <div class="hero-metrics">
+            <div class="metric-chip">
+              <strong>5th Sem</strong>
+              <span>B.E. CSE</span>
+            </div>
+            <div class="metric-chip">
+              <strong>9.14</strong>
+              <span>CGPA</span>
+            </div>
+            <div class="metric-chip">
+              <strong>4+</strong>
+              <span>Core Builds</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <ul class="facts-grid" aria-label="Academic snapshot">
+        <li data-reveal>
+          <span class="facts-label">Degree Program</span>
+          <strong>B.E. Computer Science &amp; Engineering</strong>
+        </li>
+        <li data-reveal>
+          <span class="facts-label">Academic Standing</span>
+          <strong>3rd Year (5th Semester) &middot; 9.14 CGPA</strong>
+        </li>
+        <li data-reveal>
+          <span class="facts-label">University &amp; College</span>
+          <strong>Canara Engineering College &middot; VTU</strong>
+        </li>
+      </ul>
+
+      <section class="section-block" aria-labelledby="featured-heading">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">Featured Work</p>
+            <h2 id="featured-heading">Selected Engineering Projects</h2>
+          </div>
+          <a href="projects.html">Explore all projects &rarr;</a>
+        </div>
+
+        <div class="cards-grid">
+          <article class="panel" data-reveal>
+            <a class="card-link" href="projects.html#auranote">
+              <h3>AuraNote — Lecture Companion</h3>
+              <p>Semantic search and citation-backed study assistant indexing VTU 5th semester lecture notes and question banks.</p>
+              <div class="card-link__meta">
+                <span class="pill">AI &amp; ML</span>
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg>
+              </div>
+            </a>
+          </article>
+
+          <article class="panel" data-reveal>
+            <a class="card-link" href="projects.html#campuspulse">
+              <h3>CampusPulse — Lab Portal</h3>
+              <p>Responsive web dashboard with jQuery validation, instant attendance summaries, and printable student receipts.</p>
+              <div class="card-link__meta">
+                <span class="pill pill--indigo">Web &amp; UI</span>
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg>
+              </div>
+            </a>
+          </article>
+
+          <article class="panel" data-reveal>
+            <a class="card-link" href="projects.html#nettrace">
+              <h3>NetTrace — TCP State Lab</h3>
+              <p>Interactive HTML5 Canvas simulator visualizing 3-way handshakes, packet retransmission, and congestion windows.</p>
+              <div class="card-link__meta">
+                <span class="pill">Systems</span>
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Tanishaa Shanbhag &middot; 5th Sem CSE Portfolio.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top" hidden>
+    <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg>
+  </button>
+</body>
+</html>

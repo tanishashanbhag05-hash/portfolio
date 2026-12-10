@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Academic and software engineering projects by Tanishaa Shanbhag with jQuery category filtering and search.">
+  <title>Projects | Tanishaa Shanbhag</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/jquery-app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" width="34" height="34" alt="">
+        <span>Tanishaa Shanbhag</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="site-menu"
+          >
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg>
+            <span>Menu</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a class="nav-cta" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sun"></use></svg>
+          <span data-theme-label>Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content" tabindex="-1">
+    <div class="container">
+      <header class="page-intro">
+        <div>
+          <p class="eyebrow">Engineering Portfolio</p>
+          <h1>Projects</h1>
+          <p class="page-lede">Filter academic and personal software builds by domain or keyword using jQuery.</p>
+        </div>
+      </header>
+
+      <div class="filter-controls">
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All (4)</button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web &amp; UI</button>
+          <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Systems</button>
+        </div>
+
+        <label class="visually-hidden" for="project-search">Search projects</label>
+        <input
+          id="project-search"
+          class="search-input"
+          type="search"
+          placeholder="Filter by tech or title..."
+        >
+      </div>
+
+      <p id="projects-filter-status" class="visually-hidden" aria-live="polite"></p>
+
+      <div class="cards-grid">
+        <article id="auranote" class="panel" data-category="ai" data-reveal>
+          <span class="pill">AI &amp; ML</span>
+          <h2>AuraNote — Lecture Companion</h2>
+          <p>
+            Semantic search tool that indexes 5th-semester PDF lecture notes and past VTU question papers into topic chunks
+            with page-level references.
+          </p>
+          <ul class="project-card__highlights">
+            <li>Covers DBMS, Operating Systems, and Computer Networks syllabi.</li>
+            <li>Fast vector similarity ranking with concise bullet summaries.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li class="pill">Python</li>
+            <li class="pill pill--indigo">FAISS</li>
+            <li class="pill">scikit-learn</li>
+          </ul>
+        </article>
+
+        <article id="campuspulse" class="panel" data-category="web" data-reveal>
+          <span class="pill pill--indigo">Web &amp; UI</span>
+          <h2>CampusPulse — Lab Portal</h2>
+          <p>
+            Responsive student lab submission portal built with semantic HTML5, modern CSS Grid, accessible jQuery validation,
+            and printable A4 verification receipts.
+          </p>
+          <ul class="project-card__highlights">
+            <li>Instant live search across lab batches and submission status.</li>
+            <li>One-click CSV export for faculty and lab instructors.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li class="pill">HTML5</li>
+            <li class="pill pill--indigo">CSS3</li>
+            <li class="pill">jQuery 3.7</li>
+          </ul>
+        </article>
+
+        <article id="nettrace" class="panel" data-category="systems" data-reveal>
+          <span class="pill">Systems</span>
+          <h2>NetTrace — TCP State Lab</h2>
+          <p>
+            Interactive HTML5 Canvas network simulator visualizing TCP 3-way handshakes, RTT estimation, packet loss, and
+            sliding window acknowledgments.
+          </p>
+          <ul class="project-card__highlights">
+            <li>Step-by-step timeline controls for Computer Networks lab demos.</li>
+            <li>Configurable packet drop probability and window size.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li class="pill">JavaScript</li>
+            <li class="pill pill--indigo">HTML5 Canvas</li>
+            <li class="pill">Python</li>
+          </ul>
+        </article>
+
+        <article id="reviewguard" class="panel" data-category="ai" data-reveal>
+          <span class="pill">AI &amp; ML</span>
+          <h2>ReviewGuard — Credibility Scorer</h2>
+          <p>
+            NLP text classification pipeline combining TF-IDF n-grams and logistic regression to identify burst-pattern
+            and repetitive e-commerce product reviews.
+          </p>
+          <ul class="project-card__highlights">
+            <li>Achieved 89.4% validation F1-score on curated review datasets.</li>
+            <li>Interactive confidence breakdown for flagged phrases.</li>
+          </ul>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li class="pill">Python</li>
+            <li class="pill pill--indigo">Pandas</li>
+            <li class="pill">NLP</li>
+          </ul>
+        </article>
+      </div>
+
+      <p id="projects-empty" class="panel" hidden style="margin-top:1.25rem;">
+        No projects matched that filter. Try clearing the search box or choosing "All".
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Tanishaa Shanbhag &middot; 5th Sem CSE Portfolio.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top" hidden>
+    <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg>
+  </button>
+</body>
+</html>

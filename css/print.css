@@ -1,0 +1,79 @@
+/* Print stylesheet for clean A4 Resume and Bio-data export */
+@page {
+  size: A4 portrait;
+  margin: 13mm;
+}
+
+body {
+  background: #ffffff !important;
+  background-image: none !important;
+  color: #111827 !important;
+  font-size: 10.2pt;
+  line-height: 1.42;
+}
+
+.site-header,
+.site-footer,
+.page-intro,
+.resume-toolbar,
+.back-to-top,
+.skip-link,
+.no-print {
+  display: none !important;
+}
+
+.site-main,
+.container {
+  padding: 0 !important;
+  margin: 0 !important;
+  inline-size: 100% !important;
+  max-inline-size: none !important;
+}
+
+.resume-sheet,
+.panel,
+.table-wrapper,
+.biodata-dl > div,
+.declaration-box {
+  border-color: #d1d5db !important;
+  box-shadow: none !important;
+  background: #ffffff !important;
+  color: #111827 !important;
+  backdrop-filter: none !important;
+}
+
+.resume-sheet,
+.panel {
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+.resume-header {
+  border-block-end: 1.5px solid #111827 !important;
+}
+
+.resume-section > h3,
+.resume-subtitle,
+.biodata-dl dt,
+.eyebrow,
+a {
+  color: #111827 !important;
+  text-decoration: none;
+}
+
+.data-table {
+  border: 1px solid #9ca3af;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #9ca3af !important;
+  background: #ffffff !important;
+  color: #111827 !important;
+}
+
+.resume-item,
+.panel,
+tr {
+  break-inside: avoid;
+}

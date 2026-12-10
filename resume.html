@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Printable Curriculum Vitae and Resume of Tanishaa Shanbhag, 5th Semester B.E. CSE student.">
+  <title>Resume | Tanishaa Shanbhag</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/jquery-app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" width="34" height="34" alt="">
+        <span>Tanishaa Shanbhag</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="site-menu"
+          >
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg>
+            <span>Menu</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html" aria-current="page">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a class="nav-cta" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sun"></use></svg>
+          <span data-theme-label>Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content" tabindex="-1">
+    <div class="container">
+      <header class="page-intro">
+        <div>
+          <p class="eyebrow">Curriculum Vitae</p>
+          <h1>Resume</h1>
+          <p class="page-lede">Structured for screen clarity and clean A4 PDF printing. Use Print / Save PDF below to export.</p>
+        </div>
+        <div class="resume-toolbar">
+          <button class="button button--primary" type="button" data-print-page hidden>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#printer"></use></svg>
+            Print / Save PDF
+          </button>
+          <a class="button button--secondary" href="biodata.html">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#id-card"></use></svg>
+            Open Bio-data
+          </a>
+        </div>
+      </header>
+
+      <article class="resume-sheet" aria-labelledby="resume-name">
+        <header class="resume-header">
+          <div>
+            <h2 id="resume-name">Tanishaa Shanbhag</h2>
+            <p class="resume-subtitle">B.E. Computer Science &amp; Engineering &middot; 5th Semester</p>
+            <address class="resume-contact">
+              <span>Mangaluru, Karnataka</span>
+              <a href="mailto:tanishaa.shanbhag@gmail.com">tanishaa.shanbhag@gmail.com</a>
+              <a href="tel:+919481273645">+91 94812 73645</a>
+              <a href="https://github.com/tanishashanbhag05-hash">github.com/tanishashanbhag05-hash</a>
+              <a href="https://www.linkedin.com/in/tanishaa-shanbhag">linkedin.com/in/tanishaa-shanbhag</a>
+            </address>
+          </div>
+          <div class="no-print">
+            <button
+              class="button button--secondary button--small"
+              type="button"
+              data-copy-text="tanishaa.shanbhag@gmail.com"
+              data-copy-status="resume-copy-status"
+            >
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#copy"></use></svg>
+              Copy Email
+            </button>
+            <p id="resume-copy-status" class="status-banner" aria-live="polite" style="margin-top:0.35rem; font-size:0.8rem;"></p>
+          </div>
+        </header>
+
+        <section class="resume-section" aria-labelledby="sec-objective">
+          <h3 id="sec-objective">Career Objective</h3>
+          <p>
+            Fifth-semester Computer Science and Engineering undergraduate seeking a software engineering internship to apply
+            strong foundations in data structures, modern full-stack web engineering, and applied machine learning while
+            contributing to reliable, user-centric software systems.
+          </p>
+        </section>
+
+        <section class="resume-section" aria-labelledby="sec-education">
+          <h3 id="sec-education">Education</h3>
+          <div tabindex="0" role="region" aria-labelledby="edu-table-caption" class="table-wrapper">
+            <table class="data-table">
+              <caption id="edu-table-caption">Academic Qualifications</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Qualification</th>
+                  <th scope="col">Institution</th>
+                  <th scope="col">Board / University</th>
+                  <th scope="col">Duration</th>
+                  <th scope="col">Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">B.E. in Computer Science &amp; Engineering</th>
+                  <td>Canara Engineering College</td>
+                  <td>VTU, Belagavi</td>
+                  <td><time datetime="2023">2023</time> &ndash; Present (5th Sem)</td>
+                  <td>9.14 CGPA</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pre-University Course (Class XII, PCMC)</th>
+                  <td>Sharada PU College, Mangaluru</td>
+                  <td>DPUE Karnataka</td>
+                  <td><time datetime="2021">2021</time> &ndash; <time datetime="2023">2023</time></td>
+                  <td>95.4%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Secondary School (Class X)</th>
+                  <td>Canara High School, Mangaluru</td>
+                  <td>KSEEB</td>
+                  <td><time datetime="2021">2021</time></td>
+                  <td>96.2%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="resume-section" aria-labelledby="sec-skills">
+          <h3 id="sec-skills">Technical Skills</h3>
+          <ul class="resume-list">
+            <li><strong>Languages:</strong> Python, Java, C, JavaScript (ES6+), HTML5, CSS3, SQL</li>
+            <li><strong>Web &amp; Frontend:</strong> jQuery, React, Node.js, Express, REST APIs, CSS Grid &amp; Flexbox</li>
+            <li><strong>AI &amp; Data Science:</strong> NumPy, Pandas, scikit-learn, FAISS, Matplotlib</li>
+            <li><strong>Developer Tools:</strong> Git, GitHub, VS Code, Linux CLI, Chrome DevTools, GitHub Pages</li>
+          </ul>
+        </section>
+
+        <section class="resume-section" aria-labelledby="sec-projects">
+          <h3 id="sec-projects">Academic &amp; Engineering Projects</h3>
+
+          <div class="resume-item">
+            <div class="resume-item__head">
+              <strong>AuraNote — Smart Lecture &amp; Syllabus Companion</strong>
+              <span class="resume-item__date">2026 &middot; Python, Embeddings, FAISS</span>
+            </div>
+            <ul class="resume-list">
+              <li>Built a semantic search index over 5th-semester CSE lecture notes and past VTU papers with citation snippets.</li>
+              <li>Reduced exam revision lookup time across DBMS, Computer Networks, and Operating Systems modules.</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-item__head">
+              <strong>CampusPulse — Lab Submission &amp; Attendance Portal</strong>
+              <span class="resume-item__date">2025 &middot; HTML5, CSS3, jQuery</span>
+            </div>
+            <ul class="resume-list">
+              <li>Created an accessible submission tracker with jQuery client-side validation and printable A4 student receipts.</li>
+              <li>Implemented instant table filtering and CSV export for batch lab coordinators.</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-item__head">
+              <strong>NetTrace — Interactive TCP &amp; Packet Flow Lab</strong>
+              <span class="resume-item__date">2025 &middot; JavaScript, HTML5 Canvas</span>
+            </div>
+            <ul class="resume-list">
+              <li>Simulated TCP 3-way handshake, packet drop recovery, and sliding window acknowledgments in real time.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="resume-section" aria-labelledby="sec-achievements">
+          <h3 id="sec-achievements">Certifications &amp; Extracurriculars</h3>
+          <ul class="resume-list">
+            <li>NPTEL Elite Gold Certification in Programming, Data Structures and Algorithms using Python.</li>
+            <li>Finalist, Coastal Karnataka Inter-College Hackathon (2025) — Frontend &amp; Accessibility Track.</li>
+            <li>Technical Lead, Student Coding Circle — conducted hands-on Git, HTML5, and jQuery workshops for juniors.</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Tanishaa Shanbhag &middot; 5th Sem CSE Portfolio.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top" hidden>
+    <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg>
+  </button>
+</body>
+</html>
