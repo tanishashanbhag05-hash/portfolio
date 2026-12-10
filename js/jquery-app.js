@@ -24,7 +24,7 @@
 
         if (matchesCategory && matchesSearch) {
           visibleCount += 1;
-          $card.stop(true, true).fadeIn(180);
+          $card.addClass("is-revealed").stop(true, true).fadeIn(180);
         } else {
           $card.stop(true, true).hide();
         }
